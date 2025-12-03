@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Music Band</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        header { background: #4d0404; color: rgb(136, 193, 242); padding: 20px; text-align: center; }
+        nav { background: #222; text-align: center; padding: 10px; }
+        nav a { color: rgb(206, 216, 5); margin: 0 10px; text-decoration: none; }
+        section { padding: 20px; }
+        h2 { border-bottom: 2px solid #ccc; padding-bottom: 5px; }
+
+        .box {
+            background: #f3f3f3;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .gallery img {
+            width: 100%;
+            max-width: 250px;
+            margin: 10px;
+            border-radius: 10px;
+        }
+
+        .merch img {
+            width: 150px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>The 90's Vibe Band</h1>
+    <p>Official Website</p>
+</header>
+
+<nav>
+    <a href="#music">Music</a>
+    <a href="#tour">Tour Dates</a>
+    <a href="#store">Merch Store</a>
+    <a href="#gallery">Gallery</a>
+</nav>
+
+<!-- MUSIC PLAYER -->
+<section id="music">
+    <h2>Music Player</h2>
+
+    <div class="box">
+        <h3>Latest Track: "Jo tu na mera..."</h3>
+        <audio controls>
+            <source src="music.mp3" type="audio/mpeg">
+            Your browser does not support the audio player.
+        </audio>
+        
+    </div>
+</section>
+
+<!-- TOUR DATES -->
+<section id="tour">
+    <h2>Tour Dates</h2>
+
+    <div class="box">
+        <h3>Mumbai</h3>
+        <p>december 15, 2025 — IIT Bombay.</p>
+    </div>
+
+    <div class="box">
+        <h3>Raipur</h3>
+        <p>jan 3, 2026 — Nit raipur.</p>
+    </div>
+
+    <div class="box">
+        <h3>Delhi</h3>
+        <p>April 20, 2026 — delhi university.</p>
+    </div>
+</section>
+
+<!-- MERCH STORE -->
+<section id="store">
+    <h2>Merchandise Store</h2>
+
+    <div class="box merch">
+        <img src="https://m.media-amazon.com/images/I/B1pppR4gVKL._CLa%7C2140%2C2000%7C91QHDf8MkxL.png%7C0%2C0%2C2140%2C2000%2B0.0%2C0.0%2C2140.0%2C2000.0_AC_UY1000_.png" alt="T-Shirt">
+        <h3>Band T-Shirt</h3>
+        <p>Rs.999</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="box merch">
+        <img src="https://i3.cloudfable.net/styles/550x550/19.116/Black/90s-vibe-1990s-fashion-nineties-theme-party-90s-theme-outfit-hoodie-20230520152908-vdjun5az.jpg" alt="Hoodie">
+        <h3>Band Hoodie</h3>
+        <p>rs.1499</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="box merch">
+        <img src="https://t4.ftcdn.net/jpg/15/96/61/39/360_F_1596613927_7FZFoJCVzEBvsiwfZdf5O3OhPWulWz1x.jpg" alt="Poster">
+        <h3>Signed Poster</h3>
+        <p>Rs.399</p>
+        <button>Add to Cart</button>
+    </div>
+</section>
+
+<!-- PHOTO & VIDEO GALLERY -->
+<section id="gallery">
+    <h2>Photo & Video Gallery</h2>
+
+    <h3>Photos</h3>
+    <div class="gallery">
+        <img src="https://via.placeholder.com/250x150" alt="Band Photo 1">
+        <img src="https://via.placeholder.com/250x150" alt="Band Photo 2">
+        <img src="https://via.placeholder.com/250x150" alt="Band Photo 3">
+    </div>
+
+    <h3>Videos</h3>
+    <div class="gallery">
+        <video width="250" controls>
+            <source src="video1.mp4" type="video/mp4">
+        </video>
+        <video width="250" controls>
+            <source src="video2.mp4" type="video/mp4">
+        </video>
+    </div>
+   
+</section>
+
+<footer>
+    <p>© 2025 The 90's Vibe Band — All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
